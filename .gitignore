@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Large raw datasets (download NinaPro DB2 locally)
+data/raw/*.mat
+data/raw/*.zip
+data/raw/*.tar*
+data/raw/*.csv
+data/raw/*.npy
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Optional Optuna db files
+*.db
+*.sqlite3
